@@ -84,15 +84,7 @@ We welcome constructive contributions from students and collaborators.
 - Respect licenses and acknowledge third-party resources.
 - Be respectful and supportive in discussions and code reviews.
 
-## 🐍 Contribution Snake
 
-<div align="center">
-
-The contribution snake visualizes activity on the **softvision600** GitHub account.
-
-![GitHub contribution snake](https://raw.githubusercontent.com/softvision600/softvision600/output/github-contribution-grid-snake.svg)
-
-</div>
 
 ## 🌱 Keep Learning. Keep Building.
 
